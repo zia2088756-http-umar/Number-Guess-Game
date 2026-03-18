@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guess</title>
+    <link rel="stylesheet" href="Number Guess.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Number Guessing Game</h2>
+    <div class="detail">
+    <p>Try and guess a random number between 1 to 100.</p>
+    <p>You have 10 attmpts to guess the right number</p>
+    </div>
+    <h1>Guess a Number</h1>
+    <form class="form">
+        <input type="text" id="guessField" placeholder="Enter Any Number">
+        <button id="subt">Submit Guess</button>
+    </form>
+
+    <div class="resultParse">
+        <p>Previous Gusses : <span class="gusses"></span></p>
+        <p>Gusses Remaining : <span class="lastResult">10</span></p>
+        <p class="lowOrHi"></p>
+    </div>
+    </div>
+
+    <script src="Number Guess.js"></script>
+</body>
+</html>
